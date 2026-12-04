@@ -1,8 +1,194 @@
 [
   {
+    "date": "2026-05-29",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-05-29.csv.gz",
+    "sha256": "0b80bc8c60b94220e12f302de3cbef12c192fef0f1110917725d534ab1530135",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-05-30",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-05-30.csv.gz",
+    "sha256": "57cdf741af50a935ed57c7b89600a7949edfba35e3687c003b0e23fe68bf662e",
+    "retrieved": "2026-12-04"
+  },
+  {
     "date": "2026-05-31",
     "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-05-31.csv.gz",
     "sha256": "d411478b1c1addad6ac4ef2e7ba9da7db9b16b9e18727fc741bd574585461745",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-01",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-01.csv.gz",
+    "sha256": "65130a0ae684d7ee8eec0a57738f9ee33be4f2e77a8905f8ef195e7cf8010854",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-02",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-02.csv.gz",
+    "sha256": "d4e9faa7b622d74451c43179f9602d5e28b8777bb297abb1e00ff0489b374f75",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-03",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-03.csv.gz",
+    "sha256": "1b3cf57a193316ea0caaeb8a54e79b286b52a2e83c9f373ab3d499eced856164",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-04",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-04.csv.gz",
+    "sha256": "9a7eb9ea27964810407dbff4b5c00ad09f7c2411eb1d8c97c6ffb4c75db25640",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-05",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-05.csv.gz",
+    "sha256": "f5ab030eec7fb837e5af3e56a945593b8ed39af8817c76781c6c977d8860d7e1",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-06",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-06.csv.gz",
+    "sha256": "03169543807c826b6344e32a5797e0469b398e69749b6f63d747c0d0e9d8a234",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-07",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-07.csv.gz",
+    "sha256": "7d5e796bc1ea1a1063ea3423442bfe3c7446678d94e068071998d20956eefb0f",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-08",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-08.csv.gz",
+    "sha256": "5c2874f79f88b64b805708604c98e02ddac7994641eee153abe2de1577e8c16e",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-09",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-09.csv.gz",
+    "sha256": "f734100f3fff0a09f6842544cc6f4daa4432de5a945762dc94406e69d2c63d39",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-10",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-10.csv.gz",
+    "sha256": "4d11effad9321d514e1a821bc84b19d5e44fc52834a8b1e841c21ea434f8447a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-11",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-11.csv.gz",
+    "sha256": "09941bef8ed310bad90bca983688b1ba1a7bf07d80b847c0da2e5ec315230dbd",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-12",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-12.csv.gz",
+    "sha256": "5185fae7007621e1891495c50e9f568f1954b657035dd58b8250ee9356d8337d",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-13",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-13.csv.gz",
+    "sha256": "a52c4211b90829ee87690131c77be51739bfd6ffd54720d333d63cf279822f66",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-14",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-14.csv.gz",
+    "sha256": "09e83925554fc25b53c27cfe18a7a675c68ca1e59251522fa3e29fd8b2e1963e",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-15",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-15.csv.gz",
+    "sha256": "07dbaa1b0ece63b0c654f2370f1b1f300b9c1c258e116be134a291c1b7013471",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-16",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-16.csv.gz",
+    "sha256": "c08b421b49e4b45f9df2adb24379e23c33764010553c14e04eeb1c2b83bdd1ce",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-17",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-17.csv.gz",
+    "sha256": "3d968ad0d4a1d2ea3cc8c30449926eb7a4b63339ae6248eaf7a285ff3e3152b5",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-18",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-18.csv.gz",
+    "sha256": "7139173f948b5c1696941b2f5921167a3f6db2528d1baadf6462378d90a97ef4",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-19",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-19.csv.gz",
+    "sha256": "438aaaed7173dd7502f6b6212b00397fdc6dbdd532ace6def7c6acb964815b33",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-20",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-20.csv.gz",
+    "sha256": "735d1a642d09232f3f0298f01bcba4216ac9a04afb11fabfbbd0ba610bfa025c",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-21",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-21.csv.gz",
+    "sha256": "e4e32e5c456168ef9c07db4c7dfa5d5cb7cfb969caf3f1ed4bfeb293bc9e0930",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-22",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-22.csv.gz",
+    "sha256": "e365d21b8ec4943eeb6660db3da3990820d31ef7f65c037f1997dd4eadce7498",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-23",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-23.csv.gz",
+    "sha256": "3bf75e49c6e4d36ab84db40a56bb7f429910a340414c20b5a89c4a0facc1156e",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-24",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-24.csv.gz",
+    "sha256": "a73cb86a6670b576f7f4459feac6fc32930960f0dc222b6048b12d53c8447a54",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-25",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-25.csv.gz",
+    "sha256": "f2107f95b09a05ebf2c6a276ea7e26c6fa2902ac15e6b6102a574d457d90af35",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-26",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-26.csv.gz",
+    "sha256": "db10f817a9d3ae9b3c9ff79bad93b085dc19ed18dbea1035b22c12170dedeaa9",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-27",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-27.csv.gz",
+    "sha256": "ec8537f237359f518dbd55d8a9b190a858df9718f019ac3667a4cbafa36c6dd3",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-28",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-28.csv.gz",
+    "sha256": "bd9bf3d62697236e7ce68a909f9bca6785eef7e955d45eb8aae8b11761b1adbc",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-29",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-29.csv.gz",
+    "sha256": "e07a66dfdbdf2f4be7a158560d585da5e0e7714befd4c388aa734959f8980ece",
     "retrieved": "2026-12-04"
   },
   {
@@ -12,9 +198,369 @@
     "retrieved": "2026-12-04"
   },
   {
+    "date": "2026-07-01",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-01.csv.gz",
+    "sha256": "87f4cbf53ce17b91babddbb964e302a2a9e66f3a90c719432a5a30c645210c12",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-02",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-02.csv.gz",
+    "sha256": "4384b6d9fb8b47dd2d204bac6e6dad9158775a6ad59d8d224afe5d537db2384a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-03",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-03.csv.gz",
+    "sha256": "9c433812ae890e792fbd2a8da6631bfedca293bb436ed9c270032b8dbf70552b",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-04",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-04.csv.gz",
+    "sha256": "436693488cdc2f0fe18576d67f31feaf0e4a9aa6b99a73a2fd731f7cbdcc2645",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-05",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-05.csv.gz",
+    "sha256": "da41d609f82aa92b3860daaf024c3fa1ff7efcae042ac28c73c68a5fa08a841a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-06",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-06.csv.gz",
+    "sha256": "86be6cca8476dc09f5d3e981cb791e9cd64f7ec3d29d64ee7be813454403813a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-07",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-07.csv.gz",
+    "sha256": "04c6e92634f7d96a2dfdac515377cc8fcff895d3e1116146aa528c9267bff1b4",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-08",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-08.csv.gz",
+    "sha256": "e9d4aa2a5ffe5d593569750bcc0d73ed1b4a342f0156a34b5874e46e71d17963",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-09",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-09.csv.gz",
+    "sha256": "006f492651a35d72cd61733beec3e62f11a494b0c236aa31f85eff1ba9844fb3",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-10",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-10.csv.gz",
+    "sha256": "767b00fefefd0df1f75ebc39d958a26069c3b63a728350d2cc69877cacd86d2f",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-11",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-11.csv.gz",
+    "sha256": "e86f6bbb7031c9b7d81fe8776a597aa93a0e9408c8fa7e9b946fbeb3d14c3ce2",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-12",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-12.csv.gz",
+    "sha256": "d84e563cf771074ae0b6c86f20e7a26ffb084c1ea1ff14e2a5ef9594a2aa72ec",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-13",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-13.csv.gz",
+    "sha256": "074a6c0db472e53240e1ad98afa3231e6f1d00b3544fed6613ee66e41df43265",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-14",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-14.csv.gz",
+    "sha256": "18c447cb68306770048728cabad361eca24f7eb2e9ab7c2e85a85b7873bd642a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-15",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-15.csv.gz",
+    "sha256": "7ebb666f80fafe597ac7ca2267b285bc1c923c7f1fc9e714773c214b8db46903",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-16",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-16.csv.gz",
+    "sha256": "c6faef03fe7a8fe99d72e19718e20bd563f7d4467b97dc935a9dac87b2777654",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-17",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-17.csv.gz",
+    "sha256": "f6cf4c1ff72e8861cee01c84776ebe57ea43bd1cc96a189d485c7c550917a0f1",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-18",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-18.csv.gz",
+    "sha256": "ced7643de31721ddd80655e979f650320f35e672d4bb1eb53b921b426bfb419a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-19",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-19.csv.gz",
+    "sha256": "7c89e4abcb33e759aaac18e0d54e7ecb12a06a4dde785d00376aba43284fe266",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-20",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-20.csv.gz",
+    "sha256": "3eaa529392b3724d0652bada1ec01d966695e2e235535a238ba2107c78f86452",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-21",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-21.csv.gz",
+    "sha256": "02e93c0794988084219c58ebb370051570d5456b1004a9230a10970e2d6a1782",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-22",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-22.csv.gz",
+    "sha256": "b4c38ca1eac5c169473ef91b935030eb8839b4538b06a2913388e8594d45d443",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-23",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-23.csv.gz",
+    "sha256": "fb39a9f77759e7ee96913813a6139c515392c6e32577204d0ee50b8bfb22a68e",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-24",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-24.csv.gz",
+    "sha256": "b0fce59b864186a7e50e51dee35918fc6e5365ad35fa4eea48dca3bd858b7dfb",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-25",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-25.csv.gz",
+    "sha256": "f6f0e034b4d6846914356f3ae7a495081774727831fed4901f991b9cfab51188",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-26",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-26.csv.gz",
+    "sha256": "66876a8d9736a48e91d61ef31791d38eda1a31e97e3d7d9577f7bf418fb384a0",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-27",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-27.csv.gz",
+    "sha256": "52090a061021730969cfa91ed5492b1b556e56abd9167a27307e018aeb9d0e21",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-28",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-28.csv.gz",
+    "sha256": "ff3eb794eaafacbd5c4dc0da3525556d9f2bebb6917e383cf1096cdc3c23acd4",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-29",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-29.csv.gz",
+    "sha256": "59a881f623ff13c3d4b3a51258e35bbfcbeabbf49bbe71490c105584203f7cd3",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-30",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-30.csv.gz",
+    "sha256": "fb0f4c8734b25ee136e099da90f804c6fbe5a64098ab3414ff9838df1a5c33a6",
+    "retrieved": "2026-12-04"
+  },
+  {
     "date": "2026-07-31",
     "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-31.csv.gz",
     "sha256": "bf7c93a7810dae54e554012a0bcdbe56db7ab988699d59c5240c6e7499a358bb",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-01",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-01.csv.gz",
+    "sha256": "7f81e12ce353d94d032eda4bb22bc1bf719789b6cd462f4a93d527254fe1a46b",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-02",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-02.csv.gz",
+    "sha256": "dfc865165cc90783c98e1afcaa23950544575fa469cc6ea0b24d831661dc8a29",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-03",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-03.csv.gz",
+    "sha256": "fc0805319333d8a4740b149e196138ff49d7727e08cc15423e6bba81638b683a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-04",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-04.csv.gz",
+    "sha256": "1fd4713df663c3894088499094f45789aa2f10d1a1e6711181438837639d6915",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-05",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-05.csv.gz",
+    "sha256": "6aa960a60c5c1a867806b5375c94b6371bc1dbccac7e47ce84b4a2f833ab71f6",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-06",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-06.csv.gz",
+    "sha256": "5f1c082353b951a9ff38807677325f302f41de913e8c2a801495fa96887dc8b1",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-07",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-07.csv.gz",
+    "sha256": "ce9800c49950efde94d5c86d268983fd8afb05ce50df110cdaf57e40fcfd3d39",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-08",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-08.csv.gz",
+    "sha256": "b16bee8b34d2e24faec39ce2592348e8615fb24afdcc60d06b70b905f0387e3b",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-09",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-09.csv.gz",
+    "sha256": "c31581840cd34627df08f4dc721ca2c46e362d458217961cb2b3ef7d6bfe9ccf",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-10",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-10.csv.gz",
+    "sha256": "50816670b605383000cf44af9affe28256897f8824a30254a553b0f25a58e3bc",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-11",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-11.csv.gz",
+    "sha256": "41af9e1f83eacaaaa693f0164070f8f7c1a70def90eb178af9d2018a1b2f4d5b",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-12",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-12.csv.gz",
+    "sha256": "f052ad940f5077c784f1ddc92c1450f7c172c6229a832c9f5b0765936c9c8fd4",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-13",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-13.csv.gz",
+    "sha256": "c98b798ce899af76d072388cdc5f68084c9b78b50091f1aa1505ae8a11f3a262",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-14",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-14.csv.gz",
+    "sha256": "cffa8b9858a8d642f4e7adcb7705fbb3cdc65b22d16085d7c34e60051ba69402",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-15",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-15.csv.gz",
+    "sha256": "f236c60c11cff0398c0964f241cc20f4c0ea96231a7b1dd1d39c97b2e5df0d0f",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-16",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-16.csv.gz",
+    "sha256": "2df1ef3bf896e14b579966d2e8da937fc301f4d1ace77c8727dcd07955856739",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-17",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-17.csv.gz",
+    "sha256": "cffc4b536c1aa7788fb2287d8c6fe2f50bf895ebb747bd1802acba24aa6c87d4",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-18",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-18.csv.gz",
+    "sha256": "7f9202d72a5e697c3f388804bde07fde26e46168c61753de5a653f958c41799b",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-19",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-19.csv.gz",
+    "sha256": "ddd107f94c8325511550c56e14573bc4f346c9d771913b9a5db53fb0aa9d5ad7",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-20",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-20.csv.gz",
+    "sha256": "c32b450ef2ea06d96c9b8208c60c9af6092224f8a0072481ec28957b955c3e6a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-21",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-21.csv.gz",
+    "sha256": "0c23b43823411c9688abbc5b383f64eed5f9c392c5488e4dbcbd987d2881b1c3",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-22",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-22.csv.gz",
+    "sha256": "5dba98351bbfcd5d139f0f49a0bd94c0bb4ac6569d6e6ccaa63a5925ba6878b0",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-23",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-23.csv.gz",
+    "sha256": "b8d50240b87998d2d7af5654696514bf008678b92a34e490268693e8a1c476a2",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-24",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-24.csv.gz",
+    "sha256": "c409e77efb2c00745f192751dc9259e2fe7fb771f61301b66140375636ebd3b7",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-25",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-25.csv.gz",
+    "sha256": "dd50f5a807dec4e04b6f9474e642decd106ef815ac3e5a96ed7927d6552b27fb",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-26",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-26.csv.gz",
+    "sha256": "f023e0a44cb6f28755d9673cf70405493d5881f24acb3559016ee4003b603893",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-27",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-27.csv.gz",
+    "sha256": "14556a04c217fde9435d2ee8debae1fd27c377dbe487c5ca5342dc51544db4a3",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-28",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-28.csv.gz",
+    "sha256": "62a789984bb1241d896edfbbb32f1b53d6ac450c3d5efadb33787d184ffe0d01",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-29",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-29.csv.gz",
+    "sha256": "5240f7db35aa1388fe71a73e9404d94a63e2cd642f99926dadb638bb3f7e11de",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-30",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-30.csv.gz",
+    "sha256": "4fa29fbbc8c0d0511230c282879d720a9106c66c5c22e428c36b023fcf3afc6c",
     "retrieved": "2026-12-04"
   },
   {
@@ -24,9 +570,357 @@
     "retrieved": "2026-12-04"
   },
   {
+    "date": "2026-09-01",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-01.csv.gz",
+    "sha256": "c8489e45f9b0cf87d6a92e1ae3e983cac18136650dab12c1adfe78beb2189596",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-02",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-02.csv.gz",
+    "sha256": "d21c8821469494741efef806ac77810618dbd37bb81cfc686053a709b8b337cd",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-03",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-03.csv.gz",
+    "sha256": "5b12edab6e77d935403e84570020e147ea2e5e7bd0b923897fd891db822756ae",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-04",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-04.csv.gz",
+    "sha256": "1445eaa6d5525250b107ef30c2929b8522c064d15aa58071fae63dcd68a55ee8",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-05",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-05.csv.gz",
+    "sha256": "0f430b926cb02e9c86f42414ad76693739e11521d0969d6072345b2f7e4f4151",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-06",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-06.csv.gz",
+    "sha256": "0a4ebdd9e3cc001ce78f4e40995cc88b5d821c22c145ab6c9ecbf81c4dea6afe",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-07",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-07.csv.gz",
+    "sha256": "fcdfae53ed5e1d26bb0b137f9921cf661fae231600b122bf4d69ff544375e31c",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-08",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-08.csv.gz",
+    "sha256": "1982b97d19b5ce7d1a49c2ed8b271a4271f0204c162653f146b90f74633c97b7",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-09",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-09.csv.gz",
+    "sha256": "afa1e626b79500eef1c6ee9e721e314cce10646959b2009f1b14a5a56f5de27b",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-10",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-10.csv.gz",
+    "sha256": "23f223cbf872ef8dd5d5c4b7093786a0702266e2e60ba93d4816b81bf41c5336",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-11",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-11.csv.gz",
+    "sha256": "6a51a571dd1322c0a5400fc9ec4a642065ae84f3d44d7ef0bc003930fd6246f6",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-12",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-12.csv.gz",
+    "sha256": "64e03d9420d33b1767f2475c02c9e02dd876113c2f5b64ffb44904a13f986596",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-14",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-14.csv.gz",
+    "sha256": "e86d3f16033a72f6fdc640fd7803f46ad1edb2a72bd2972f7c94d510c8be1b95",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-15",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-15.csv.gz",
+    "sha256": "bd7992658022328b570156bfeefb27c5a826ceb0846a875be638772badb082c9",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-16",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-16.csv.gz",
+    "sha256": "c246e01f74eb8875d2e4798d7283fefb5376dfbde0dd2967a6f56f78cb49c053",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-17",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-17.csv.gz",
+    "sha256": "300079af8d19d83d8c274c881b2abb5bc7ba5a914636cb5be977f85068c87a36",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-18",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-18.csv.gz",
+    "sha256": "dead770b503d6ed5b21764b5a6c13a5289e846a2b58447e251f8ff07e2df0a02",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-19",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-19.csv.gz",
+    "sha256": "faeefd9b89f56be2d28c74fd7a52d311ec88267bb85751f7c227e1fb514d30ff",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-20",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-20.csv.gz",
+    "sha256": "e1ee52d5862958b1b5c1c66df6a9fa909bc4dee4ee70c4cd98a32157008fddc6",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-21",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-21.csv.gz",
+    "sha256": "bb0c501bb6e92daa006985ccbbf48d2b55bf173a41fa261c3ee8749aec24f4e5",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-22",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-22.csv.gz",
+    "sha256": "9384107c86ca568a7999d393dbbf376c114b7f39e0b903b5325844502bd1b522",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-23",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-23.csv.gz",
+    "sha256": "cab6654133431f10aa83873c1a554bca93b7fe245377ad92fb018fb93fdd354a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-24",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-24.csv.gz",
+    "sha256": "2ee5e5ca529fc86ee5a14129a4abd46a15afefa5f57cab7457dc27812954aaed",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-25",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-25.csv.gz",
+    "sha256": "b70b561d3f27ef471e9bb37bc8161a37d9af2f0d045ce51004d585ac8c9a88d0",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-26",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-26.csv.gz",
+    "sha256": "5aeeccfc43a53d092e479b32290b496200dabb1449b2585c861270450ed2d9fa",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-27",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-27.csv.gz",
+    "sha256": "becd0f24ec65779f5e846d162c7bcdca01ff857c0e51e7303a1aac37489d8678",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-28",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-28.csv.gz",
+    "sha256": "57cd5f244f3f91f20fb47a9a974e235362a70c59319e97ca84ae800982f62f02",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-29",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-29.csv.gz",
+    "sha256": "7a35ed29b5375597608ec9d3713c178f97a6d2140c8fbd0a853bced681185ba8",
+    "retrieved": "2026-12-04"
+  },
+  {
     "date": "2026-09-30",
     "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-30.csv.gz",
     "sha256": "9280e7bf91236ac499c4a945647c6e13a35a3fe13abc75a8a3687c53ff271cf0",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-01",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-01.csv.gz",
+    "sha256": "ea145072c4b02c6fd0054798c02c7fcda2af1ccdecad5e61443462b14380ac32",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-02",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-02.csv.gz",
+    "sha256": "22a12140d3e825f798d1b480a8357b4db580ed243965089d500ff7a1c16bcfff",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-03",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-03.csv.gz",
+    "sha256": "2cb30e5f09c224833473e39936ae95fe6ca54990f7afbf542ab7134cf11c6e11",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-04",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-04.csv.gz",
+    "sha256": "bb44922cd89238ded64b1175fde580a03eab11fcd853d54091ac7a0478737f40",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-05",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-05.csv.gz",
+    "sha256": "2747c44a7b9d419b99d7699dbdadc2a050ad45cc71b59a4fe5624766eb2dc6b0",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-06",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-06.csv.gz",
+    "sha256": "538a61d88a46ffeeea81312f072bfef4591ef5786fe40b59a43c41f29b63b7cf",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-07",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-07.csv.gz",
+    "sha256": "cf432922ae8033ded4501b3450b0b2d4928bf7400d78604f92a9feaa2f8d6173",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-08",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-08.csv.gz",
+    "sha256": "225be9fe3d7caa4fe578339ea925e546b1e9a15e0229996dded5a493357a0995",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-09",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-09.csv.gz",
+    "sha256": "e45984f59781f9377a3cff266d1f08ea3003f748524a79a4af8e15f63ce0161b",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-10",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-10.csv.gz",
+    "sha256": "12f16302955b94ac220c1115b56c307ab2965a5281a12ca98316157cbeacdb8c",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-11",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-11.csv.gz",
+    "sha256": "ecebf16d86bac1489209d2fc01382593408e7e25f088d897a6c36926a1dfcc9b",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-12",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-12.csv.gz",
+    "sha256": "aecb734479e854e4317ddeeac4af93e13b75663f89a06cdd5c9783037b02edcc",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-13",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-13.csv.gz",
+    "sha256": "b5bf5751c672219e6ef99bebb1ca48c43ec3dbf307687d62aec6a6207b44768d",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-14",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-14.csv.gz",
+    "sha256": "fbfd79f39a0c7622d27719b37f306725a3bf42b51ee94267d37766df476473de",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-15",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-15.csv.gz",
+    "sha256": "8b8e4cb87fa0e136f0698ff5a7ae0c83f7e2bd25ed04251c9e91e714af0ddc20",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-16",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-16.csv.gz",
+    "sha256": "4456d27ac044c8274a19a4df9064590b2e91f5c59f1e6ecae8548e567fec5535",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-17",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-17.csv.gz",
+    "sha256": "537db366a7f084758f4278f64ad49a5329bc363e29c9a0bc93993bc69e5092a3",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-18",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-18.csv.gz",
+    "sha256": "fd6d2eece11248446857dde7d2e7bdbc36be84692e1a665cef4a0a95c70bea57",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-19",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-19.csv.gz",
+    "sha256": "f2afda9f649cc2f5b7afc118c224d822f75cd6669f241e7ed491e8b1fe6e6c57",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-20",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-20.csv.gz",
+    "sha256": "c5cf57ceabb33b0923b0a86dc8e966aa94ce7e92365323395ad714c121b3237a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-21",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-21.csv.gz",
+    "sha256": "2818418a73ca58fee73a6b5bb8f601fa07fd26a43472ff538a8004d1363d4ef0",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-22",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-22.csv.gz",
+    "sha256": "83ce38013bbf79500b30b88f8fd3b3b3176a3c585faf6407e4f12f8499b85ccb",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-23",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-23.csv.gz",
+    "sha256": "414aa22855500156e6a164dd8a7e26abbb741ab87af3479f4c05944ab95e22bd",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-24",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-24.csv.gz",
+    "sha256": "7ca57448beba596d01749cc392cdd9b272b35b23a3c00a3bad90af3ee3d0a433",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-25",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-25.csv.gz",
+    "sha256": "1dd383c0e0e95d0ef53a1f536cf1b7e5fc45a299e011884b622a058fd533ab7f",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-26",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-26.csv.gz",
+    "sha256": "40fae96a83a7223f2ea98c8f9a5492a517ec3f2647ec07652b689cc11da9d244",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-27",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-27.csv.gz",
+    "sha256": "4a47657f4123b134e206591c06c3fc57b246568b3931ca06ef7d765ebd452cf2",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-28",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-28.csv.gz",
+    "sha256": "6b046831e4ebc8d00c3958f3c5d92f36142eeef84322cdc32a3e4b87ec507aaa",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-29",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-29.csv.gz",
+    "sha256": "28f3b5e49cf860b6d11efadd48cf3d33070a46cfc95470928be1076413ce39af",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-30",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-30.csv.gz",
+    "sha256": "d1cdc1ad3dc59290d4c2832667cef9d5b75c4c4468d709bdf26c5c98d1ef21a6",
     "retrieved": "2026-12-04"
   },
   {
@@ -36,9 +930,183 @@
     "retrieved": "2026-12-04"
   },
   {
+    "date": "2026-11-01",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-01.csv.gz",
+    "sha256": "cd97fd81c11f77d0bc139e5816ef949e5388a37dc79ee4e91caaa23817ca9165",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-02",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-02.csv.gz",
+    "sha256": "6aad9b8b77f04a8411d67828fe5f6723db33974165a783bbfdc1277b9e9acf9b",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-03",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-03.csv.gz",
+    "sha256": "27c0267550b6154597ef05cb1c624696e306f54894c5d8c05481e56e82a2a20c",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-04.csv.gz",
+    "sha256": "6b4ce44e0c15808b64c8f8bb8eab4408adea9d8d1ce7380d7fc5c1e2b7c2f267",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-05",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-05.csv.gz",
+    "sha256": "1c213f1c74154f20a1789ea028f67d0e6ed17a34feaa0c87fb3cc837369e9b97",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-06",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-06.csv.gz",
+    "sha256": "fbe2742ffa8a9073d24e508f52a40e0138b46714da63570af0ef317b451ebdeb",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-07",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-07.csv.gz",
+    "sha256": "06cb9e67c32c2e809a177454b3180262a5c1219a9bf7ebf7ea9a2a6d14218720",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-08",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-08.csv.gz",
+    "sha256": "b3fbf4aeb74d71854ae5bdf5dec396e98a34822cbfaa0c49b234b277f2354bfe",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-09",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-09.csv.gz",
+    "sha256": "ffd35f8c1eae62f3cedfaf4f850547a1739b9434ffae861f8ea720b2834ac23c",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-10",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-10.csv.gz",
+    "sha256": "95a182c7d29f913546d3ea3a7f2d76cc349d2c7466a9902319adde00d34d44e6",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-11",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-11.csv.gz",
+    "sha256": "40fbd73171ac1a93a9b5c401bfea72da364575f5f3ca1806e9aa15865ad8d95e",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-12",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-12.csv.gz",
+    "sha256": "5349155964648496544c624fca07b807d7343286a22f05403c106970e3efdaa7",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-13",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-13.csv.gz",
+    "sha256": "a6f383e818582ea2462de45f4f3122c9819065234bf15c72f36ecddf834018b9",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-14",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-14.csv.gz",
+    "sha256": "d4b15a3f85b8bf06a84f0b2d3301a869595ca668cf485a0fd3a4c7b0c2f02fcb",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-15",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-15.csv.gz",
+    "sha256": "f7508b2d0b6ac609ff0c8e3209ac42fbce007bb2993ed0d0f422e3a5233a994d",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-16",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-16.csv.gz",
+    "sha256": "7c86c61db8ac1bdf5772d1cccb335a888575a2023d8e6e229b028d7fe6b8ce10",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-17",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-17.csv.gz",
+    "sha256": "0caa2bc3e746d0d4edf097da50ed858cd6a82ac135a8659865049c32f170e42f",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-18",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-18.csv.gz",
+    "sha256": "e69fadf35d0b6eef4a1151f012c7f451ff2de92e1041b8d3d616a6052497f040",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-19",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-19.csv.gz",
+    "sha256": "4fb454da92bb283838502302a51f05ca9e57aac3538dcd433937afbd54b072f3",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-20",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-20.csv.gz",
+    "sha256": "67543981b5c8501de2112e510dc7928470ed86e103bedbec630115809f796044",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-21",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-21.csv.gz",
+    "sha256": "7c7472ace4fe6c8c4f604c95d4c2e6ba98445ba36be0c4b6197f344feaa29b0e",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-22",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-22.csv.gz",
+    "sha256": "9c0d03d2a06e3ca0db11660c4a63314e55644f896945546f3e3190c8b1bdc3e6",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-23",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-23.csv.gz",
+    "sha256": "71166d17608c749ffbf409f765421b9c1689686a8831df97dc59459f580da61f",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-24",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-24.csv.gz",
+    "sha256": "e4a94917412696112b2cbdaa692ac313b512e7790d51739bbd932c797572ff41",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-25",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-25.csv.gz",
+    "sha256": "710143f0220efb0ffef64fa50bdee4a55f688e6e94d02e6d82c4a302252d6a00",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-26",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-26.csv.gz",
+    "sha256": "61970385f6528dc5f495f16e49fcf0844f9cde29265cef0f839ce97e80155e2a",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-28",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-28.csv.gz",
+    "sha256": "603b386d5c629df00db153c17caba811495ae87daa7d3b010cabc0bb5349319e",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-29",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-29.csv.gz",
+    "sha256": "12a9d701f1e8f14ff32f404cbe46ee3d34237f082a1c61531b4a035d4f6039ce",
+    "retrieved": "2026-12-04"
+  },
+  {
     "date": "2026-11-30",
     "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-30.csv.gz",
     "sha256": "9a4cef60d4f4fc24e75af4e08f3fd426b162f4b6d0584e40659cb674bb642c2d",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-12-01",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-12-01.csv.gz",
+    "sha256": "e68c671e81742ddc9b049c0bd647275723096bf43d7ac5dcf285aa84daac0a58",
     "retrieved": "2026-12-04"
   },
   {

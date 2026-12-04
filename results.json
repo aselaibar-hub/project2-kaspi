@@ -1,29 +1,29 @@
 {
-  "rows": 2846,
-  "unique_products": 870,
+  "rows": 66140,
+  "unique_products": 1778,
   "main": {
-    "below": 10,
+    "below": 23,
     "above": 1,
-    "control_below": 33,
-    "control_above": 9,
-    "binom_p": 0.005859375,
-    "fisher_p": 0.3270024261253556
+    "control_below": 64,
+    "control_above": 25,
+    "binom_p": 1.4901161193847656e-06,
+    "fisher_p": 0.00845567599763048
   },
   "window_200": {
-    "below": 12,
-    "above": 1,
-    "control_below": 42,
-    "control_above": 11,
-    "binom_p": 0.001708984375,
-    "fisher_p": 0.255478918427975
+    "below": 28,
+    "above": 2,
+    "control_below": 79,
+    "control_above": 34,
+    "binom_p": 4.33996319770813e-07,
+    "fisher_p": 0.00507594385965592
   },
   "window_500": {
-    "below": 15,
-    "above": 5,
-    "control_below": 66,
-    "control_above": 34,
-    "binom_p": 0.020694732666015625,
-    "fisher_p": 0.30643245448932493
+    "below": 36,
+    "above": 10,
+    "control_below": 132,
+    "control_above": 81,
+    "binom_p": 7.820860426477338e-05,
+    "fisher_p": 0.024497128784708087
   },
   "last_snapshot": {
     "below": 7,
@@ -32,5 +32,13 @@
     "control_above": 4,
     "binom_p": 0.0078125,
     "fisher_p": 0.3517797552836485
+  },
+  "original_month_end_sample": {
+    "below": 10,
+    "above": 1,
+    "control_below": 33,
+    "control_above": 9,
+    "binom_p": 0.005859375,
+    "fisher_p": 0.3270024261253556
   }
 }

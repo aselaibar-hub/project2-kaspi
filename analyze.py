@@ -32,11 +32,20 @@ def main():
     latest = [int(row['price_kzt']) for row in rows if row['latest_per_product'] == '1']
     december = [int(row['price_kzt']) for row in rows if row['snapshot_date'] == '2026-12-03']
     assert len({row['product_id'] for row in rows if row['latest_per_product'] == '1'}) == len(latest)
+    month_end_dates = {
+        '2026-05-31', '2026-06-30', '2026-07-31', '2026-08-31',
+        '2026-09-30', '2026-10-31', '2026-11-30', '2026-12-03',
+    }
+    month_end_latest = {}
+    for row in rows:
+        if row['snapshot_date'] in month_end_dates:
+            month_end_latest[row['product_id']] = int(row['price_kzt'])
     result = {'rows': len(rows), 'unique_products': len(latest),
               'main': comparisons(latest, 100),
               'window_200': comparisons(latest, 200),
               'window_500': comparisons(latest, 500),
-              'last_snapshot': comparisons(december, 100)}
+              'last_snapshot': comparisons(december, 100),
+              'original_month_end_sample': comparisons(month_end_latest.values(), 100)}
     with (ROOT / 'delivery_tariffs.csv').open(newline='', encoding='utf-8') as f:
         for row in csv.DictReader(f):
             assert Decimal(row['fee_2026_kzt']) - Decimal(row['fee_2025_kzt']) == Decimal(row['fee_change_kzt'])

@@ -1,20 +1,17 @@
 # Findings
 
-## Fee comparison
+The 2025 and 2026 schedules show a nationwide charge increase of KZT 500.14 for a KZT 10,000 parcel under 5 kg, before VAT. In the 2026 schedule alone, the fee rises KZT 500 when an order crosses from KZT 9,999 to 10,000.
 
-The published nationwide delivery tariff for a below-5-kg order at KZT 10,000 increased from KZT 799.00 under the February 2025 schedule to KZT 1,299.14 under the January 2026 schedule. This comparison is before VAT. At KZT 9,999, the respective tariffs are KZT 799.00 and KZT 799.14. The delivery fee changes by KZT 500 within the 2026 schedule when the order crosses from KZT 9,999 to KZT 10,000.
+Each test uses one price per product in its sample. Counts are for [anchor − width, anchor) and [anchor, anchor + width). Fisher’s exact test compares the KZT 10,000 anchor to the pooled KZT 8,000, 9,000, 11,000 and 12,000 anchors.
 
-## Listing price tests
-
-Each product contributes its latest observed price. The two sides of any window are [anchor − width, anchor) and [anchor, anchor + width). Fisher’s exact test compares the share below KZT 10,000 with the pooled share below KZT 8,000, 9,000, 11,000 and 12,000. The two tests are one-sided and use a 5% significance threshold.
-
-| Sample and window | Below / at or above KZT 10,000 | Below / at or above nearby anchors | Exact binomial p | Fisher exact p |
+| Sample and window | Below / upper at 10,000 | Below / upper at controls | Binomial p | Fisher exact p |
 |---|---:|---:|---:|---:|
-| Latest per product, KZT 100 | 10 / 1 | 33 / 9 | 0.0059 | 0.3270 |
-| Latest per product, KZT 200 | 12 / 1 | 42 / 11 | 0.0017 | 0.2555 |
-| Latest per product, KZT 500 | 15 / 5 | 66 / 34 | 0.0207 | 0.3064 |
-| December 3 snapshot only, KZT 100 | 7 / 0 | 21 / 4 | 0.0078 | 0.3518 |
+| All snapshots, KZT 100 | 23 / 1 | 64 / 25 | 1.49012e-06 | 0.0085 |
+| All snapshots, KZT 200 | 28 / 2 | 79 / 34 | 4.33996e-07 | 0.0051 |
+| All snapshots, KZT 500 | 36 / 10 | 132 / 81 | 7.82086e-05 | 0.0245 |
+| Original eight snapshots, KZT 100 | 10 / 1 | 33 / 9 | 0.00585938 | 0.3270 |
+| December 3 only, KZT 100 | 7 / 0 | 21 / 4 | 0.0078125 | 0.3518 |
 
-There are more sampled prices just below KZT 10,000 than just above. The comparison with other round-price anchors gives insufficient evidence that this imbalance is stronger at KZT 10,000. The tests are exploratory and include very few listings in the primary price window. Posted prices are distinct from actual order totals, and the data have no comparable pre-change listing sample. The results cannot establish that the tariff caused sellers to change prices.
+Both tests reject their nulls at 5% in the expanded sample. The original eight-snapshot analysis and December 3 alone do not reject the second null. Differences in coverage, price endings and product mix may matter. These are exploratory comparisons of published prices; no pre-policy listings, sales records or merchant margins are observed.
 
-See [results.json](results.json) for exact outputs and [README.md](README.md) for provenance and recommendations.
+The source contains a price of KZT 10. Its meaning is unverified, so it is retained in the clean extract and excluded from every test by the stated price windows. No prices were imputed.
