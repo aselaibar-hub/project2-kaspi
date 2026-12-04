@@ -1,0 +1,36 @@
+{
+  "rows": 2846,
+  "unique_products": 870,
+  "main": {
+    "below": 10,
+    "above": 1,
+    "control_below": 33,
+    "control_above": 9,
+    "binom_p": 0.005859375,
+    "fisher_p": 0.3270024261253556
+  },
+  "window_200": {
+    "below": 12,
+    "above": 1,
+    "control_below": 42,
+    "control_above": 11,
+    "binom_p": 0.001708984375,
+    "fisher_p": 0.255478918427975
+  },
+  "window_500": {
+    "below": 15,
+    "above": 5,
+    "control_below": 66,
+    "control_above": 34,
+    "binom_p": 0.020694732666015625,
+    "fisher_p": 0.30643245448932493
+  },
+  "last_snapshot": {
+    "below": 7,
+    "above": 0,
+    "control_below": 21,
+    "control_above": 4,
+    "binom_p": 0.0078125,
+    "fisher_p": 0.3517797552836485
+  }
+}

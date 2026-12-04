@@ -1,59 +1,54 @@
-# The KZT 10,000 delivery threshold on Kaspi.kz
+# Kaspi.kz and the KZT 10,000 delivery threshold
 
 Data Analytics · Project 2 · Task 2
 
-Start with [the one-page memo](memo.pdf). The project models whether the published Kaspi Delivery tariff increases the risk of low or negative contribution margin for merchants selling items near KZT 10,000. It focuses on city and nationwide shipments below 5 kg in two product categories: clothing and food.
+Start with [the one-page management memo](memo.pdf). This study separates the documented change in seller delivery fees from the question of how prices are distributed near the threshold.
 
-## The process and the bottleneck
+## Business problem and bottleneck
 
-**Merchant sets price → Customer places order → Kaspi selects delivery tariff → Order is fulfilled → Delivery fee is charged → Merchant calculates contribution margin.**
+For merchants selling lightweight home goods, moving through KZT 10,000 can sharply increase the delivery charge. The fee becomes relevant when a seller sets a listing price but is charged when an eligible order is fulfilled. A seller needs to know the fee before deciding whether the price covers costs.
 
-The bottleneck is the tariff selection step. For lightweight nationwide orders, moving from KZT 9,999 to KZT 10,000 raises the delivery fee from KZT 799.14 to KZT 1,299.14 before VAT. That is KZT 500 more in delivery cost for KZT 1 more in order value, before the small change in sales commission. For a city delivery, the step is KZT 400. The comparison is within the 2026 tariff schedule.
+**Seller sets price → Buyer orders → Kaspi selects route and tariff tier → Order is fulfilled → Fee is debited → Seller reviews margin.**
 
-Three sources of margin exposure:
+The bottleneck is tariff selection at the pricing boundary. The price tier, delivery route and parcel weight determine the published shipping charge. Commission, procurement and packaging determine whether the seller can absorb it. Individual subsidies, discounts and the VAT treatment can affect the amount the seller ultimately bears.
 
-1. **Delivery fee design.** The order crosses into a new price tier, where route and parcel weight determine the fee. This is the direct mechanism we test.
-2. **Other marketplace charges.** Commission varies by product category and reduces the amount available to absorb the delivery fee.
-3. **Merchant operating costs.** Higher procurement or packaging costs leave less margin before delivery charges.
+## Published tariff comparison
 
-## Public evidence
+These are historical tariff schedules, effective February 3, 2025 and January 1, 2026. Fees are before VAT. The cases hold order value, route and the below-5-kg parcel band constant.
 
-| Source | What it supports |
-|---|---|
-| [Kaspi Delivery tariff schedule, effective January 1, 2026](https://guide.kaspi.kz/cdn/content/pay/product/documents/Magazin/stoimost-servisa-kaspi-dostavka-s-1-1-2026.pdf?ri=c83b8b14-612d-4aab-908c-44648aa9eb51) | Exact fee bands and the KZT 10,000 threshold |
-| [Invoices.kz delivery guide](https://invoices.kz/guides/tarify-dostavki-kaspi-magazin) | Independent explanation of the fee bands and seller billing |
-| [Quanta’s marketplace fee guide](https://quantaapp.kz/blog/komissiya-kaspi-dlya-prodavcov) | Third-party summary of how delivery and commission enter seller costs, including rates by category |
-| [Kaspi Marketplace commission guide](https://guide.kaspi.kz/partner/ru/shop/conditions/q1344) | Official rules on category commissions and the link to the full tariff schedule |
-| [Kaspi FY 2025 financial results, page 12](https://ir.kaspi.kz/media/4Q__FY_2025_Financial_Results_.pdf#page=12) | Business context on Marketplace delivery and other value-added services |
+| Route | KZT 9,999 in 2025 → 2026 | KZT 10,000 in 2025 → 2026 | 2026 fee step at KZT 10,000 |
+|---|---:|---:|---:|
+| City | 699.00 → 699.14 | 699.00 → 1,099.14 | +400.00 |
+| Nationwide | 799.00 → 799.14 | 799.00 → 1,299.14 | +500.00 |
+| Express | 799.00 → 799.14 | 799.00 → 1,699.14 | +900.00 |
 
-Sources were accessed December 3, 2026. Third-party guides explain the published rules. They do not provide observed merchant margins.
+At KZT 10,000, the nationwide fee increases by KZT 500.14 year over year under these schedules. The within-2026 fee increase between KZT 9,999 and 10,000 is KZT 500, before VAT. At exactly KZT 10,000, KZT 8,700.86 remains after the standard nationwide delivery fee alone. A merchant can deduct their actual commission, procurement and packing costs from that amount to evaluate the order. These are fee comparisons and budget thresholds; no merchant cost distribution is assumed.
 
-## Files
+## What the observed listing data show
 
-| File | Purpose |
-|---|---|
-| [memo.pdf](memo.pdf) | One-page management memo |
-| [data_note.pdf](data_note.pdf) | One-page summary of sources, methods, assumptions and limitations |
-| [data_raw.csv](data_raw.csv), [data_clean.csv](data_clean.csv) | Simulated order inputs and transformed records containing the published fee rules |
-| [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | Definitions, types, units, valid ranges and missing-value handling |
-| [RESULTS.md](RESULTS.md) | Hypotheses, test statistics, sensitivity checks and a price illustration |
-| [analysis.ipynb](analysis.ipynb) | Notebook with runnable preparation, tests, and sensitivity checks |
-| [prepare_data.py](prepare_data.py), [analyze.py](analyze.py) | Reproducible data preparation and analysis |
+The dataset covers eight public snapshots of home-goods results in Astana, from May 31 to December 3, 2026. For the tests, each product contributes only its latest observed listing price. The sample contains 870 unique products, and 11 fall within KZT 100 on either side of the threshold. KZT 10,000 belongs to the upper band.
 
-## Reproduce the analysis
+| Test | H0 | H1 | Outcome |
+|---|---|---|---|
+| 1 · Exact one-sided binomial test | Probability of being below the threshold, conditional on entering the window, is 50% | More prices are below than at or above | 10 below vs 1 at or above, p = 0.0059 |
+| 2 · One-sided Fisher exact test | The below-window share is equal to the share at nearby round-price anchors | The below-window share is higher at KZT 10,000 | 10/11 vs 33/42 at KZT 8,000, 9,000, 11,000 and 12,000, p = 0.3270 |
 
-Use Python 3.10 or later. Run the following commands from the repository folder.
+At 5%, reject H0 in Test 1 and retain insufficient evidence to reject H0 in Test 2. Wider windows and a latest-snapshot check give the same decisions. Nearby round prices also show some concentration just below the round number, and the threshold sample is small. The listing data cannot attribute this pattern to seller delivery fees. They do not contain transactions, charged fees or merchant costs.
 
-```bash
-python -m pip install numpy scipy
-python prepare_data.py
-python analyze.py
-```
+**Recommendation.** Pilot a fee preview at listing time near KZT 10,000. Show separate quotes for city, nationwide and Express shipping and let sellers enter their own costs. Measure actual contribution margin per eligible fulfilled order and conversion by merchant group. Use authorized, de-identified transactional data for validation.
 
-The preparation script regenerates both CSVs with a fixed seed. The analysis script regenerates RESULTS.md. For an interactive run, open analysis.ipynb from the project folder in a Python notebook environment. The 1,600 orders and costs are simulated. The project cannot measure actual seller losses, changes in demand, or the impact of the move from 2025 to 2026 tariffs.
+## Sources and scope
 
-## Decision and validation
+- [Kaspi seller delivery tariff effective February 3, 2025](https://guide.kaspi.kz/cdn/content/pay/Informatsiya-o-stoimosti-uslug-k-dogovoru-s-Kaspi-Magazinom-Kaspi-Dostavka.pdf?ri=d7585bf3-d059-4a93-a78a-6af873f823b6) and [2026 fee schedule](https://guide.kaspi.kz/cdn/content/pay/product/documents/Magazin/stoimost-servisa-kaspi-dostavka-s-1-1-2026.pdf?ri=c83b8b14-612d-4aab-908c-44648aa9eb51) establish the actual fee rules.
+- [Kaspi’s official tariff announcement and subsidy figures](https://ok.ru/group/70000007800083/topic/158773780187923) report more than 150 million deliveries in 2025, roughly KZT 85 billion in 2025 subsidies and around KZT 100 billion planned for 2026. Those aggregate figures do not measure a seller’s costs or identify which orders are subsidized.
+- [Invoices.kz’s delivery guide](https://invoices.kz/guides/tarify-dostavki-kaspi-magazin) gives the seller-facing interpretation, including that the fee is charged when the order is delivered.
+- [KaspiPulse by Academica](https://github.com/gzharassov/kaspipulse) publishes the real listing observations under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This student adaptation selects fields and snapshots, deduplicates and adds derived variables. Source file URLs, access date and checksums are in [SOURCES.json](SOURCES.json). This project is independent of Kaspi and Academica.
 
-Kaspi could give merchants a fee and margin preview near the threshold, using costs entered by the merchant. A pilot could assign participating merchants to the preview or current workflow for four weeks. Track contribution margin per eligible order, the share of fulfilled orders with negative margin, and conversion. Randomize by merchant to keep one seller's orders in one group. The route loss-rate gap reverses in the narrowest price window, so the pilot should review results by price band. Merchants would need their own selling price, product cost, packaging, commission, delivery and VAT records to validate the model.
+All web sources above were accessed December 4, 2026.
 
-Kaspi’s [order API documentation](https://guide.kaspi.kz/partner/ru/shop/api/general/q3193) describes access through an authenticated merchant account. A validation study would need seller-authorized order records joined with product costs from merchant accounting. Keep customer identifiers and financial records out of the public repository.
+## Run or review
+
+- [data_raw.csv](data_raw.csv) is an extracted, uncleaned set of public listing fields with seller and product names excluded. [data_clean.csv](data_clean.csv) retains one row per product per snapshot date. [Data dictionary](DATA_DICTIONARY.md) explains all fields, admissible values and missing-value handling.
+- [analysis.ipynb](analysis.ipynb) has executed outputs for preparation and both hypotheses. [results.json](results.json) contains the exact results. [delivery_tariffs.csv](delivery_tariffs.csv) transcribes the six official scenario comparisons.
+- [data_note.pdf](data_note.pdf) documents data provenance, bias and limitations.
+- Run `python -m pip install scipy`, then `python prepare_data.py` and `python analyze.py` in this directory with Python 3.10 or later. Use `python prepare_data.py --refresh` to recreate the raw extraction from the pinned source files. No scraping of Kaspi is required.

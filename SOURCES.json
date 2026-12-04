@@ -1,0 +1,50 @@
+[
+  {
+    "date": "2026-05-31",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-05-31.csv.gz",
+    "sha256": "d411478b1c1addad6ac4ef2e7ba9da7db9b16b9e18727fc741bd574585461745",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-06-30",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-06-30.csv.gz",
+    "sha256": "2a2597e5610c6381f42719d3792a0bfd7c85ae71058d1ab9732b79b89323e9a3",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-07-31",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-07-31.csv.gz",
+    "sha256": "bf7c93a7810dae54e554012a0bcdbe56db7ab988699d59c5240c6e7499a358bb",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-08-31",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-08-31.csv.gz",
+    "sha256": "990f13e2547f4afb294e6e84034faed109abe981fcbd31c232320d8be55cfee6",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-09-30",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-09-30.csv.gz",
+    "sha256": "9280e7bf91236ac499c4a945647c6e13a35a3fe13abc75a8a3687c53ff271cf0",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-10-31",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-10-31.csv.gz",
+    "sha256": "912c5895558df8bfc9003640266883783c5f4f04d4b5ea7b89032fb7b20109d8",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-11-30",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-11-30.csv.gz",
+    "sha256": "9a4cef60d4f4fc24e75af4e08f3fd426b162f4b6d0584e40659cb674bb642c2d",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "date": "2026-12-03",
+    "url": "https://raw.githubusercontent.com/gzharassov/kaspipulse/c224c6c912e8cebd9088caf05d375fde6e5b515e/data/weekly/2026-12-03.csv.gz",
+    "sha256": "5a72855aa3c1c8a0497228a2c6f5838f56191dfd3f7833428cab3209e87794aa",
+    "retrieved": "2026-12-04"
+  }
+]
